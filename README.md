@@ -5,13 +5,13 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 10 July 2024 - To: 15 December 2026
+From: 10 July 2024 - To: 16 December 2026
 
-Total Time: 473 hrs 42 mins
+Total Time: 474 hrs 41 mins
 
-SQL           202 hrs 17 mins       >>>>>>>>>>---------------   41.34 %
-Python        177 hrs 14 mins       >>>>>>>>>----------------   36.22 %
-Markdown      31 hrs 26 mins        >>-----------------------   06.43 %
+SQL           202 hrs 31 mins       >>>>>>>>>>---------------   41.30 %
+Python        177 hrs 39 mins       >>>>>>>>>----------------   36.23 %
+Markdown      31 hrs 38 mins        >>-----------------------   06.45 %
 Other         15 hrs 34 mins        >------------------------   03.18 %
 ```
 
